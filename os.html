@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Świąteczny mini-OS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snow" id="snow"></div>
+
+  <main class="app">
+    <div class="topbar">
+      <div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      <span></span>
+      <span id="clock">24.12</span>
+    </div>
+
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab active" data-tab="log">Wspomnienia</button>
+      <button type="button" class="tab" data-tab="mood">Gorszy dzień</button>
+    </nav>
+
+    <section class="content">
+      <!-- 1. Wspomnienia -->
+      <div class="panel active" id="log">
+        <h1>Wesołych świąt</h1>
+
+        <div class="uptime-box">
+          <span class="uptime-label">Liczba dni od 1 SPOTKANIA:</span>
+          <span id="meeting-counter">obliczanie...</span>
+        </div>
+
+        <div class="grid">
+          <div class="tile">
+            <span class="tag">Wrzesień</span>
+            <strong>26.09.2026 - Pierwsze spotkanie</strong>
+            <p class="tile-desc">Przypadkowe spotkanie na urodzinach Janka, które doprowadziło do aktualnego etapu naszej znajomości.</p>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Październik</span>
+            <strong>06.10.2026 - Dzień, od którego piszemy codziennie</strong>
+            <p class="tile-desc">Początek codziennych rozmów i żartów.</p>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Październik</span>
+            <strong>16.10.2026 - Moje urodziny</strong>
+            <p class="tile-desc">Dzień, w którym spotkaliśmy się drugi raz.</p>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Październik</span>
+            <strong>31.10.2026 - Halloween</strong>
+            <p class="tile-desc">Impreza halloweenowa ze świetnymi ludźmi.</p>
+            <button
+              type="button"
+              class="tile-link"
+              data-photo="assets/haloween.jpg"
+              data-tag="Październik"
+              data-title="31.10.2026 - Halloween"
+              data-desc="Kadr z Halloween."
+            >Zobacz zdjęcie →</button>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Listopad</span>
+            <strong>02.11.2026 - Wyjazd do Warszawy</strong>
+            <p class="tile-desc">Wypad na obiad, wejście na Pałac Kultury oraz kino.</p>
+            <button
+              type="button"
+              class="tile-link"
+              data-photos="assets/warszawa1.JPEG,assets/warszawa2.JPEG,assets/warszawa3.JPEG"
+              data-captions="Szczyt Pałacu Kultury i Nauki|Ujęcie na Pałac|Wspólne zdjęcie na tle Pałacu"
+              data-tag="Listopad"
+              data-title="02.11.2026 - Wyjazd do Warszawy"
+              data-desc="Kliknij strzałki lub przesuń palcem."
+            >Zobacz zdjęcia (3) →</button>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Listopad</span>
+            <strong>21.11.2026 - Koncert chłopaków</strong>
+            <p class="tile-desc">Świetnie spędzony czas w towarzystwie naszych przyjaciół.</p>
+            <button
+              type="button"
+              class="tile-link"
+              data-photos="assets/film1.MP4,assets/film2.mp4,assets/film3.mp4"
+              data-tag="Listopad"
+              data-title="21.11.2026 - Koncert chłopaków"
+              data-desc="Kliknij strzałki lub przesuń palcem."
+            >Zobacz filmy (3) →</button>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Grudzień</span>
+            <strong>04.12.2026 - Urodziny Maćka</strong>
+            <p class="tile-desc">Urodziny naszego wspólnego przyjaciela.</p>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Grudzień</span>
+            <strong>05.12.2026 - Wypad na łyżwy</strong>
+            <p class="tile-desc">Świetnie spędzony wieczór na lodowisku.</p>
+            <button
+              type="button"
+              class="tile-link"
+              data-photos="assets/lyzwy1.JPEG,assets/lyzwy2.JPEG,assets/lyzwy3.JPEG"
+              data-captions="Lodowisko – pierwsze kółka|Lodowisko – ciąg dalszy|Nie znam typa"
+              data-tag="Grudzień"
+              data-title="05.12.2026 - Wypad na łyżwy"
+              data-desc="Kliknij strzałki lub przesuń palcem."
+            >Zobacz zdjęcia (3) →</button>
+          </div>
+
+          <div class="tile">
+            <span class="tag">Grudzień</span>
+            <strong>18.12.2026 - 18. urodziny przyjaciółki</strong>
+            <p class="tile-desc">Wieczór urodzinowy.</p>
+            <button
+              type="button"
+              class="tile-link"
+              data-photos="assets/18_1.JPEG,assets/18_2.JPEG,assets/18_3.JPEG"
+              data-tag="Grudzień"
+              data-title="18.12.2026 - 18. urodziny przyjaciółki"
+              data-desc="Kliknij strzałki lub przesuń palcem."
+            >Zobacz zdjęcia (3) →</button>
+          </div>
+        </div>
+
+        <!-- Sekcja: reszta zdjęć / outtakes -->
+        <section class="extras-section" aria-label="Pozostałe zdjęcia">
+          <h2 class="extras-title">Pozostałe / Outtakes</h2>
+          <p class="tile-desc">Klatki, które nie załapały się na konkretny wpis.</p>
+
+          <button
+            type="button"
+            class="tile-link extras-album-btn"
+            data-tag="ARCHIVE"
+            data-title="Pozostałe zdjęcia"
+            data-desc="Kliknij strzałki lub przesuń palcem."
+            data-photos="assets/tak1.JPEG,assets/tak2.JPEG,assets/tak3.jpg,assets/tak4.jpg,assets/tak5.jpg,assets/tak6.jpg,assets/tak7.jpg,assets/tak8.jpg,assets/tak9.jpg,assets/tak10.jpg"
+          >Otwórz archiwum →</button>
+
+          
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- 2. Losowanie na gorszy dzień -->
+      <div class="panel" id="mood">
+        <h1>Przycisk na gorszy dzień</h1>
+        <p>Kliknij, jak mózg odmawia współpracy albo dzień jest zbyt „poniedziałkowy”.</p>
+        <div class="box">
+          <div class="joke" id="jokeText">Kliknij „Losuj”, aby wylosować czarny chumor</div>
+          <div class="sub" id="jokeNote"></div>
+        </div>
+        <div class="row">
+          <button type="button" class="btn" id="nextJoke">Losuj</button>
+          <button type="button" class="btn secondary" id="copyJoke">Kopiuj</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Podgląd zdjęcia / filmu (Lightbox) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-card">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Zamknij">✕</button>
+      <img id="lightboxImg" alt="" />
+      <div class="lightbox-body">
+        <span class="tag" id="lightboxTag"></span>
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+      </div>
+      <div class="lightbox-nav" id="lightboxNav" hidden>
+        <button type="button" id="prevPhoto">← Poprzednie</button>
+        <span id="photoCounter">1 / 1</span>
+        <button type="button" id="nextPhoto">Następne →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
