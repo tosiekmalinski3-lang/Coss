@@ -411,3 +411,85 @@ code {
     align-items: flex-start;
   }
 }
+
+.uptime-box {
+  margin: 12px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: monospace;
+  font-size: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+}
+
+.uptime-label {
+  opacity: 0.75;
+  font-weight: bold;
+}
+
+#meeting-counter {
+  font-weight: 600;
+}
+
+.lightbox video {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #000;
+}
+
+.boot-page {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.boot-wrap {
+  width: 100%;
+  max-width: 520px;
+}
+
+.boot-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(15, 20, 30, 0.85);
+  backdrop-filter: blur(10px);
+}
+
+.boot-body {
+  padding: 28px 24px;
+  display: grid;
+  gap: 14px;
+  text-align: center;
+}
+
+.boot-desc {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.boot-enter {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  margin-top: 6px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.back-link {
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
